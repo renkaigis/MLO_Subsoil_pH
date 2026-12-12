@@ -1,0 +1,12 @@
+variable,dbf_field,label,meaning,unit_or_scale,sample_min,sample_max
+Terrain_Ruggedness_Index,TRI,Terrain ruggedness,Local variation in relief,Source scale,0.436569,14.884683
+AACN,AACN,AACN,Altitude above channel network base level,Source scale,0,106.665482
+Landsat_Band1,LS_Band1,Landsat band 1,Landsat 7 ETM+ blue band (0.45–0.52 µm),Image values,35,70
+Elevation,Elevation,Elevation,Elevation above sea level,m,79.178253,212.420502
+Hillshading,Hillshade,Hillshading,Modelled terrain shading,Source scale,0.26092,22.576077
+Light_insolation,LightIns,Insolation,Potential annual solar radiation,Source scale,1342.93042,1909.7721
+Mid_Slope_Positon,MidSlope,Mid-slope position,Relative slope position,Index,0.00169,0.94982
+MRVBF,MRVBF,MRVBF,Multiresolution valley-bottom flatness,Index,2.7e-05,3.982124
+NDVI,NDVI,NDVI,Normalised difference vegetation index,Supplied index,-0.438202,-0.08
+TWI,TWI,TWI,Topographic wetness index,Index,8.463613,19.789326
+Slope,Slope,Slope,Slope angle,Degrees,0.275002,18.697443
