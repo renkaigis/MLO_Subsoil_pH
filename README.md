@@ -78,3 +78,13 @@ The profile and grid data come from the [ithir collection](https://github.com/br
 ## Authorship
 
 The data, code and documentation are shared anonymously for peer review. The authors’ names and affiliations will be added to this record when the accepted article is published.
+
+## License
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+The original datasets, research outputs and documentation in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Third-party datasets remain subject to their original licensing terms.
+
+Please cite the associated publication when using these materials.
